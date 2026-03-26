@@ -1,0 +1,28 @@
+# Java e Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+atlassian-ide-plugin.xml
+out/
+
+# Eclipse
+.settings/
+.project
+.classpath
+.factorypath
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker (Opcional: ignore se quiser que outros usem seu compose)
+#.env
